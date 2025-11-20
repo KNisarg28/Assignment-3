@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8080";
+const API_BASE = "https://assignment3-image-latest.onrender.com";
 
 function fetchProducts() {
     fetch(`${API_BASE}/products/`)
